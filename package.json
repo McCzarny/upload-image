@@ -1,6 +1,6 @@
 {
   "name": "upload-image",
-  "version": "2.0.5",
+  "version": "2.0.6",
   "description": "An action that uploads an image and stores a url to it.",
   "main": "index.js",
   "scripts": {
@@ -34,20 +34,21 @@
   "homepage": "https://github.com/McCzarny/upload-image#readme",
   "dependencies": {
     "@actions/core": "^2.0.0",
-    "acorn": "^8.15.0",
-    "axios": "^1.13.5",
-    "cloudinary": "^2.9.0",
-    "form-data": "^4.0.5",
-    "jquery": "^4.0.0"
+    "acorn": "^8.19.0",
+    "axios": "^1.21.1",
+    "cloudinary": "^2.11.0",
+    "form-data": "^4.0.6",
+    "jquery": "^4.1.0"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.38.4",
-    "dotenv": "^17.2.4",
-    "eslint": "^10.0.0",
+    "@eslint/js": "^10.0.1",
+    "@vercel/ncc": "^0.45.0",
+    "dotenv": "^18.0.10",
+    "eslint": "^10.16.0",
     "eslint-config-google": "^0.14.0",
-    "eslint-plugin-jest": "^29.13.0",
-    "globals": "^17.3.0",
-    "jest": "^30.2.0",
+    "eslint-plugin-jest": "^29.17.2",
+    "globals": "^17.15.0",
+    "jest": "^30.5.2",
     "node-fetch": "^3.3.2"
   }
 }
